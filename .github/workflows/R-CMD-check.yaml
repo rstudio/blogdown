@@ -66,10 +66,3 @@ jobs:
         shell: Rscript {0}
 
       - uses: r-lib/actions/check-r-package@HEAD
-
-      - name: Test coverage
-        if: success() && runner.os == 'Linux' && matrix.config.r == 'release'
-        run: |
-          pak::pkg_install('covr')
-          covr::codecov()
-        shell: Rscript {0}
