@@ -52,7 +52,7 @@ You may not be satisfied with the default site created from `new_site()`. There 
 
 There are two main places to get help:
 
-1. The [RStudio community](https://forum.posit.co/tags/c/R-Markdown/10/blogdown) is a friendly place to ask any questions about **blogdown**. Be sure to use the `blogdown` tag.
+1. The [RStudio community](https://forum.posit.co) is a friendly place to ask any questions about **blogdown**. Be sure to use the `blogdown` tag.
 
 1. [Stack Overflow](https://stackoverflow.com/questions/tagged/blogdown) is a great source of answers to common **blogdown** questions. Use the tags [`[r][blogdown]`](https://stackoverflow.com/questions/tagged/blogdown+r) if you ask a question.
 
